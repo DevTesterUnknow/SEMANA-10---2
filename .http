@@ -1,0 +1,20 @@
+# GET http://localhost:1234/user
+
+
+
+# POST http://localhost:1234/newUser
+# Content-Type: application/json
+
+# {
+#   "nombre": "Alejandro",
+#   "correo": "alejandro@gmail.com",
+#   "telefono": "93582345234",
+#   "ciudad": "Lima"
+# }
+
+PUT http://localhost:1234/newUser/4
+Content-Type: application/json
+
+{
+  "nombre": "Carlos"
+}
